@@ -1,0 +1,6 @@
+log_line,category,recommended_action,user_feedback
+"2025-10-06 17:53:10,247 - cm_status_main - INFO - Succeeded to initialize pyspark version: 2.4.4.502.mapr-636",Healthy log,No action needed.,False
+"2025-10-06 17:53:10,247 - cm_status_main - INFO - Successfully ran pyspark_p1.py",Healthy log,No action needed.,False
+"2025-10-06 17:53:10,247 - cm_status_main - INFO - Successfully ran pyspark_p2.py",Healthy log,No action needed.,False
+"2025-10-06 17:53:10,247 - cm_status_main - ERROR - Error is: Expected an indented block",Syntax issue,"""Ensure that the code block following a statement requiring indentation (like a function definition or loop) is properly indented.""",True
+"2025-10-07 15:25:37,346 - cm_status_main - ERROR - Error is: File ""pyspark_p3.py"", line 14 : SyntaxError: '(' was never closed",Syntax issue,"""Check line 14 in pyspark_p3.py and ensure that all opening parentheses '(' have corresponding closing parentheses ')'.""",True

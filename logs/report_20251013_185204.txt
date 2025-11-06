@@ -1,0 +1,6 @@
+2025-10-06 14:07:31,699 - log_report - HEALTHY LOG - No action needed.
+2025-10-06 14:07:31,699 - log_report - HEALTHY LOG - No action needed.
+2025-10-06 14:07:31,699 - log_report - HEALTHY LOG - No action needed.
+2025-10-06 14:07:31,699 - log_report - HEALTHY LOG - No action needed.
+2025-10-06 14:07:31,699 - log_report - SERVER ISSUE - "Restart the Spark application to reinitialize the SparkContext."
+2025-10-06 14:07:31,699 - log_report - HEALTHY LOG - No action needed.

@@ -1,0 +1,7 @@
+log_line,category,recommended_action,user_feedback
+"2025-10-06 14:07:31,699 - cm_status_main - INFO - Succeeded to initialize pyspark version: 2.4.4.502.mapr-636",Healthy log,No action needed.,False
+"2025-10-06 14:07:31,699 - cm_status_main - INFO - Successfully ran pyspark_p1.py",Healthy log,No action needed.,False
+"2025-10-06 14:07:31,699 - cm_status_main - INFO - Successfully ran pyspark_p2.py",Healthy log,No action needed.,False
+"2025-10-06 14:07:31,699 - cm_status_main - INFO - Successfully ran pyspark_p3.py",Healthy log,No action needed.,False
+"2025-10-06 14:07:31,699 - cm_status_main - ERROR - Error is: Failed to stop Spark session: SparkContext already stopped.",Server issue,"""Restart the Spark application to reinitialize the SparkContext.""",True
+"2025-10-06 14:07:31,699 - cm_status_main - INFO - CM Status Snapshot Pre-Validation completed in 750.2606915234647 seconds",Healthy log,No action needed.,False

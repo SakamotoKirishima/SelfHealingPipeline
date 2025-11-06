@@ -1,0 +1,3 @@
+log_line,category,recommended_action,user_feedback
+"2025-10-06 18:01:32,296 - cm_status_main - INFO - Succeeded to initialize pyspark version: 2.4.4.502.mapr-636",Healthy log,No action needed.,False
+"2025-10-06 18:01:32,296 - cm_status_main - ERROR - Error is: Table or view not found: nonexistent_table",Control issue,Logged control issue. No immediate fix.,False

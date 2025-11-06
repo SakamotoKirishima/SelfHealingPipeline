@@ -1,0 +1,1 @@
+2025-10-06 17:56:44,675 - cm_status_main - ERROR - Error is: HTTPConnectionPool(host='nonexistent-website.example.com', port=80): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object>: Failed to establish a new connection: [Errno -2] Name or service not known'))

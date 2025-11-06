@@ -1,0 +1,12 @@
+log_line,category,recommended_action,user_feedback
+"2025-10-06 12:19:24,054 - snapshot_prev_validation - INFO - Succeeded to initialize pyspark version: 2.4.4.502.mapr-636",Healthy log,No action needed.,False
+"2025-10-06 12:29:29,887 - snapshot_pre_validation - ERROR - Cust360 Snapshot doesn't exist for 202509",Control issue,Logged control issue. No immediate fix.,False
+"2025-10-06 12:29:29,887 - snapshot_pre_validation - ERROR - TRIUMPH Balance Snapshot doesn't exist for 202509",Control issue,Logged control issue. No immediate fix.,False
+"2025-10-06 12:19:24,054 - snapshot_prev_validation - INFO - Spark session stopped",Healthy log,No action needed.,False
+"2025-10-06 12:19:24,054 - snapshot_prev_validation - INFO - CM Status Snapshot Pre-Validation completed in 2633.2592863015566 seconds",Healthy log,No action needed.,False
+"2025-10-06 12:19:24,054 - sor_prev_validation - INFO - Succeeded to initialize pyspark version: 2.4.4.502.mapr-636",Healthy log,No action needed.,False
+"2025-10-06 12:23:28,645 - sor_prev_validation - INFO - No missing regions in card detail table",Healthy log,No action needed.,False
+"2025-10-06 12:23:28,645 - sor_prev_validation - INFO - No missing regions in cif table",Healthy log,No action needed.,False
+"2025-10-06 12:30:37,173 - sor_prev_validation - INFO - CM Status Table doesn't exist for 2025-09-01",Control issue,Logged control issue. No immediate fix.,False
+"2025-10-06 12:19:24,054 - sor_prev_validation - INFO - Spark session stopped",Healthy log,No action needed.,False
+"2025-10-06 12:30:37,173 - sor_prev_validation - INFO - CM Status  Pre-Validation completed in 1244.975466612321 seconds",Healthy log,No action needed.,False

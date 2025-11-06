@@ -1,0 +1,11 @@
+log_line,category,recommended_action,user_feedback
+"2025-10-06 12:43:57,424 - snapshot_pre_validation - INFO - Succeeded to initialize pyspark version: 2.4.4.502.mapr-636",Healthy log,No action needed.,False
+"2025-10-06 12:43:57,425 - snapshot_pre_validation - INFO - Cust360 Snapshot exists for 202509",Healthy log,No action needed.,False
+"2025-10-06 12:43:57,425 - snapshot_pre_validation - INFO - GSTAR Account Snapshot exists for 202509",Healthy log,No action needed.,False
+"2025-10-06 12:43:57,425 - snapshot_pre_validation - INFO - Spark Session stopped",Healthy log,No action needed.,False
+"2025-10-06 12:43:57,425 - snapshot_pre_validation - INFO - CM Status Snapshot Pre-Validation completed in 2582.6413266755458 seconds",Healthy log,No action needed.,False
+"2025-10-06 12:43:57,425 - sor_prev_validation - INFO - Succeeded to initialize pyspark version: 2.4.4.502.mapr-636",Healthy log,No action needed.,False
+"2025-10-06 12:43:57,425 - sor_prev_validation - ERROR - Card Detail Table has mising regions: ['MNS', 'US', 'APAAR']",Control issue,Logged control issue. No immediate fix.,False
+"2025-10-06 12:43:57,425 - sor_prev_validation - ERROR - AR Account Table has mising regions: ['MNS', 'US', 'APAAR']",Control issue,Logged control issue. No immediate fix.,False
+"2025-10-06 12:43:57,425 - sor_prev_validation - INFO - CM Status Table doesn't exist for 2025-09-01",Control issue,Logged control issue. No immediate fix.,False
+"2025-10-06 12:43:57,425 - sor_prev_validation - INFO - CM Status Pre-Validation completed in 2582.6413266755458 seconds",Healthy log,No action needed.,False

@@ -1,0 +1,5 @@
+2025-10-06 17:53:10,247 - cm_status_main - INFO - Succeeded to initialize pyspark version: 2.4.4.502.mapr-636
+2025-10-06 17:53:10,247 - cm_status_main - INFO - Successfully ran pyspark_p1.py
+2025-10-06 17:53:10,247 - cm_status_main - INFO - Successfully ran pyspark_p2.py
+2025-10-06 17:53:10,247 - cm_status_main - ERROR - Error is: Expected an indented block
+2025-10-07 15:25:37,346 - cm_status_main - ERROR - Error is: File "pyspark_p3.py", line 14 : SyntaxError: '(' was never closed

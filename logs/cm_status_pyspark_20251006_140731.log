@@ -1,0 +1,6 @@
+2025-10-06 14:07:31,699 - cm_status_main - INFO - Succeeded to initialize pyspark version: 2.4.4.502.mapr-636
+2025-10-06 14:07:31,699 - cm_status_main - INFO - Successfully ran pyspark_p1.py
+2025-10-06 14:07:31,699 - cm_status_main - INFO - Successfully ran pyspark_p2.py
+2025-10-06 14:07:31,699 - cm_status_main - INFO - Successfully ran pyspark_p3.py
+2025-10-06 14:07:31,699 - cm_status_main - ERROR - Error is: Failed to stop Spark session: SparkContext already stopped.
+2025-10-06 14:07:31,699 - cm_status_main - INFO - CM Status Snapshot Pre-Validation completed in 750.2606915234647 seconds
